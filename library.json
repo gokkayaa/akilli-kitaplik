@@ -270,7 +270,7 @@
      "title": "Burası İstanbul",
      "ready": true,
      "pages": 48,
-     "audio": false,
+     "audio": true,
      "new": true
     },
     {
@@ -279,7 +279,7 @@
      "title": "Pembe Konak",
      "ready": true,
      "pages": 48,
-     "audio": false,
+     "audio": true,
      "new": true
     },
     {
@@ -288,7 +288,7 @@
      "title": "Ekip İşi",
      "ready": true,
      "pages": 48,
-     "audio": false,
+     "audio": true,
      "new": true
     }
    ]
