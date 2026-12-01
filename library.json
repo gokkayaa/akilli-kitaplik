@@ -255,6 +255,14 @@
      "ready": true,
      "pages": 32,
      "new": true
+    },
+    {
+     "id": "buyuk-sef-yarismasi",
+     "no": 4,
+     "title": "Büyük Şef Yarışması",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
