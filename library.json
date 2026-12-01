@@ -246,6 +246,14 @@
      "ready": true,
      "pages": 32,
      "new": true
+    },
+    {
+     "id": "haritanin-gizemi",
+     "no": 5,
+     "title": "Haritanın Gizemi",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
