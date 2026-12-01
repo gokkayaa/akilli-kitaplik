@@ -230,6 +230,14 @@
      "pages": 32,
      "audio": true,
      "new": true
+    },
+    {
+     "id": "uzaya-yolculuk",
+     "no": 3,
+     "title": "Uzaya Yolculuk",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
