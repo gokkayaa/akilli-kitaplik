@@ -215,6 +215,14 @@
    "note": "",
    "books": [
     {
+     "id": "takimlar-yarisiyor",
+     "no": 1,
+     "title": "Takımlar Yarışıyor",
+     "ready": true,
+     "pages": 32,
+     "new": true
+    },
+    {
      "id": "kutlama-gunu",
      "no": 2,
      "title": "Kutlama Günü",
