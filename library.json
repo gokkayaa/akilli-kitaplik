@@ -232,6 +232,14 @@
    "note": "",
    "books": [
     {
+     "id": "bizim-mahalleye-hos-geldiniz",
+     "no": 1,
+     "title": "Bizim Mahalleye Hoş Geldiniz",
+     "ready": true,
+     "pages": 32,
+     "new": true
+    },
+    {
      "id": "mahallede-hirsiz-var",
      "no": 2,
      "title": "Mahallede Hırsız Var",
