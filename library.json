@@ -247,6 +247,14 @@
      "pages": 32,
      "audio": true,
      "new": true
+    },
+    {
+     "id": "korona-korona",
+     "no": 3,
+     "title": "Korona Korona!",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
