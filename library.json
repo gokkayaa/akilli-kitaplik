@@ -238,6 +238,14 @@
      "ready": true,
      "pages": 32,
      "new": true
+    },
+    {
+     "id": "minik-gezgin-duman-milasta",
+     "no": 4,
+     "title": "Minik Gezgin Duman Milas’ta!",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
