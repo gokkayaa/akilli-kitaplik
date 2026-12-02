@@ -189,6 +189,22 @@
      "ready": true,
      "pages": 32,
      "new": true
+    },
+    {
+     "id": "kristal-yumurta",
+     "no": 4,
+     "title": "Kristal Yumurta",
+     "ready": true,
+     "pages": 32,
+     "new": true
+    },
+    {
+     "id": "haritanin-gizemi-a1",
+     "no": 5,
+     "title": "Haritanın Gizemi",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
