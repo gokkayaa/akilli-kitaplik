@@ -173,6 +173,22 @@
      "ready": true,
      "pages": 32,
      "new": true
+    },
+    {
+     "id": "oyun-icinde-oyun",
+     "no": 2,
+     "title": "Oyun İçinde Oyun",
+     "ready": true,
+     "pages": 32,
+     "new": true
+    },
+    {
+     "id": "cevabin-pesinde",
+     "no": 3,
+     "title": "Cevabın Peşinde",
+     "ready": true,
+     "pages": 32,
+     "new": true
     }
    ]
   },
